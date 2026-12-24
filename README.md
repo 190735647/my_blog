@@ -1,4 +1,4 @@
-# 林墨笔记 · 技术博客
+# 翔宇笔记 · 技术博客
 
 一个使用原生 **HTML + CSS + JavaScript** 编写的前端技术博客，无框架、无构建步骤、无外部依赖。包含首页、文章列表、文章详情、关于我四个页面，桌面端两栏布局、手机端单栏布局。
 
@@ -141,7 +141,7 @@ my-blog/
 ## 自定义站点
 
 - **站点名称、作者信息、自我介绍、技能、联系方式**：修改 `js/main.js` 顶部的 `SITE` 对象。
-  - 当前作者「林墨」、邮箱、GitHub、掘金、X 链接均为示例占位，请替换为你的真实信息。
+  - 当前作者为「朱翔宇」，GitHub 链接已指向真实账号 `github.com/190735647`；邮箱、掘金、X 仍为示例占位（`zhuxiangyu@example.com`、`juejin.cn/user/zhuxiangyu`、`@zhuxiangyu`），请替换为你的真实信息。
   - 站点名称还出现在 `index.html` 的 `<title>`、导航 Logo 与页脚中，修改时请一并替换。
 - **配色、圆角、字体、阴影、行高**：修改 `css/style.css` 顶部 `:root` 中的设计变量。
 - **封面与插图**：替换 `assets/images/covers/`、`assets/images/posts/` 下的 SVG，或换成 JPG / PNG / WebP（同步修改 `articles` 中的路径即可）。

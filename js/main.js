@@ -1,7 +1,7 @@
 'use strict';
 
 /* ==========================================================================
- * 林墨笔记 · 纯前端技术博客
+ * 翔宇笔记 · 纯前端技术博客
  * 结构：站点数据 → 文章模拟数据 → 工具函数 → 视图渲染 → 路由与交互
  * 后续接入后端时，只需把 SITE / articles 替换为接口返回的数据即可。
  * ========================================================================== */
@@ -10,22 +10,22 @@
  * 1. 站点与作者信息
  * -------------------------------------------------------------------------- */
 const SITE = {
-  name: '林墨笔记',
+  name: '翔宇笔记',
   tagline: '把踩过的坑，写成照亮前路的灯。',
   description: '记录前端开发、AI 编程与独立产品路上的实践与思考。',
   author: {
-    name: '林墨',
+    name: '朱翔宇',
     role: '全栈工程师 · 独立开发者',
     tagline: '相信好代码和好文字，都能让复杂的世界清晰一点。',
     avatar: 'assets/images/avatar.svg',
     location: '杭州',
-    email: 'linmo.dev@example.com',
-    github: 'https://github.com/linmo-dev',
+    email: 'zhuxiangyu@example.com',
+    github: 'https://github.com/190735647',
     juejin: 'https://juejin.cn/',
     about: [
-      '我是林墨，一名常驻杭州的全栈工程师，也是喜欢把想法做成小产品的独立开发者。白天我在团队里负责 Web 应用的架构与前端体验，晚上和周末则折腾自己的小项目，或者把最近的思考写成文章。工作之外，我喜欢城市漫步、手冲咖啡，以及读一些与技术无关的书。',
+      '我是朱翔宇，一名常驻杭州的全栈工程师，也是喜欢把想法做成小产品的独立开发者。白天我在团队里负责 Web 应用的架构与前端体验，晚上和周末则折腾自己的小项目，或者把最近的思考写成文章。工作之外，我喜欢城市漫步、手冲咖啡，以及读一些与技术无关的书。',
       '我的技术旅程从大学时用 jQuery 写课程作业开始，后来经历了从 Vue 到 React、从前端到 Node.js 全栈、再到这两年在工作流里深度使用 AI 编程工具的转变。每一次转变都让我更确定一件事：**技术是解决问题的手段，而不是目的本身。**',
-      '这个博客叫「林墨笔记」，是我从 2024 年开始维护的自留地。这里主要写三类内容：前端与全栈开发的实战经验、AI 编程工具的深度使用心得，以及独立开发路上的复盘与思考。我希望每一篇都尽量做到：有观点、有代码、有可以带走的经验。如果你对文章内容有疑问，或者想聊聊某个产品想法，欢迎随时联系我。'
+      '这个博客叫「翔宇笔记」，是我从 2024 年开始维护的自留地。这里主要写三类内容：前端与全栈开发的实战经验、AI 编程工具的深度使用心得，以及独立开发路上的复盘与思考。我希望每一篇都尽量做到：有观点、有代码、有可以带走的经验。如果你对文章内容有疑问，或者想聊聊某个产品想法，欢迎随时联系我。'
     ],
     skills: [
       {
@@ -48,28 +48,28 @@ const SITE = {
     contacts: [
       {
         label: '邮箱',
-        value: 'linmo.dev@example.com',
-        href: 'mailto:linmo.dev@example.com',
+        value: 'zhuxiangyu@example.com',
+        href: 'mailto:zhuxiangyu@example.com',
         icon: 'mail',
         hint: '技术交流 / 合作洽谈'
       },
       {
         label: 'GitHub',
-        value: 'github.com/linmo-dev',
-        href: 'https://github.com/linmo-dev',
+        value: 'github.com/190735647',
+        href: 'https://github.com/190735647',
         icon: 'github',
         hint: '开源项目与代码'
       },
       {
         label: '掘金',
-        value: 'juejin.cn/user/linmo',
+        value: 'juejin.cn/user/zhuxiangyu',
         href: 'https://juejin.cn/',
         icon: 'pen',
         hint: '技术文章同步更新'
       },
       {
         label: 'X / Twitter',
-        value: '@linmo_dev',
+        value: '@zhuxiangyu',
         href: 'https://x.com/',
         icon: 'at',
         hint: '日常碎片与产品动态'
@@ -1290,7 +1290,7 @@ function renderHomePage() {
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>记录 · 思考 · 分享</p>
           <h1 class="hero-title">把踩过的坑，<br>写成<span class="text-accent">照亮前路的灯</span>。</h1>
-          <p class="hero-desc">欢迎来到林墨笔记。这里记录我在前端开发、AI 编程与独立产品路上的实践与思考——不追逐热点，只写经过验证的经验。</p>
+          <p class="hero-desc">欢迎来到翔宇笔记。这里记录我在前端开发、AI 编程与独立产品路上的实践与思考——不追逐热点，只写经过验证的经验。</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/articles">浏览全部文章 ${icon('arrowRight', 16)}</a>
             <a class="btn btn-ghost" href="#/about">关于我</a>
@@ -1306,7 +1306,7 @@ function renderHomePage() {
             <span class="hero-code__dots"><i></i><i></i><i></i></span>
             <em>profile.js</em>
           </div>
-          <pre><code><span class="tok-key">const</span> <span class="tok-var">linmo</span> = {
+          <pre><code><span class="tok-key">const</span> <span class="tok-var">xiangyu</span> = {
   <span class="tok-prop">role</span>: <span class="tok-str">'全栈工程师'</span>,
   <span class="tok-prop">focus</span>: [<span class="tok-str">'前端'</span>, <span class="tok-str">'AI 编程'</span>, <span class="tok-str">'独立产品'</span>],
   <span class="tok-prop">belief</span>: <span class="tok-str">'把复杂讲简单'</span>,
@@ -1664,7 +1664,7 @@ function renderNotFoundPage() {
  * 8. 路由与页面控制
  * -------------------------------------------------------------------------- */
 const NAV_KEYS = ['home', 'articles', 'about'];
-const DEFAULT_TITLE = '林墨笔记 —— 记录前端、AI 与独立开发';
+const DEFAULT_TITLE = '翔宇笔记 —— 记录前端、AI 与独立开发';
 const DEFAULT_DESC = SITE.description;
 
 let currentRoute = { name: 'home', path: '/' };
@@ -1742,11 +1742,11 @@ function renderApp() {
       html = renderArticlesPage(route);
       navKey = 'articles';
       const keyword = route.query.trim();
-      if (route.category && keyword) title = `${route.category} · 搜索「${keyword}」 | 林墨笔记`;
-      else if (route.category) title = `${route.category} · 全部文章 | 林墨笔记`;
-      else if (keyword) title = `搜索「${keyword}」 | 林墨笔记`;
-      else title = '全部文章 | 林墨笔记';
-      description = `林墨笔记的全部文章，共 ${sortedArticles.length} 篇，涵盖前端开发、AI 编程、后端与工程化实践。`;
+      if (route.category && keyword) title = `${route.category} · 搜索「${keyword}」 | 翔宇笔记`;
+      else if (route.category) title = `${route.category} · 全部文章 | 翔宇笔记`;
+      else if (keyword) title = `搜索「${keyword}」 | 翔宇笔记`;
+      else title = '全部文章 | 翔宇笔记';
+      description = `翔宇笔记的全部文章，共 ${sortedArticles.length} 篇，涵盖前端开发、AI 编程、后端与工程化实践。`;
       break;
     }
 
@@ -1757,12 +1757,12 @@ function renderApp() {
         html = page.template;
         articleToc = page.toc;
         navKey = 'articles';
-        title = `${article.title} | 林墨笔记`;
+        title = `${article.title} | 翔宇笔记`;
         description = getExcerpt(article, 120);
       } else {
         html = renderNotFoundPage();
         navKey = '';
-        title = '文章未找到 | 林墨笔记';
+        title = '文章未找到 | 翔宇笔记';
         description = '你访问的文章不存在或已被移动。';
       }
       break;
@@ -1771,14 +1771,14 @@ function renderApp() {
     case 'about':
       html = renderAboutPage();
       navKey = 'about';
-      title = '关于我 | 林墨笔记';
-      description = `关于林墨：${SITE.author.role}。${SITE.author.tagline}`;
+      title = '关于我 | 翔宇笔记';
+      description = `关于朱翔宇：${SITE.author.role}。${SITE.author.tagline}`;
       break;
 
     default:
       html = renderNotFoundPage();
       navKey = '';
-      title = '页面未找到 | 林墨笔记';
+      title = '页面未找到 | 翔宇笔记';
       description = '你访问的页面不存在。';
       break;
   }
@@ -1837,10 +1837,10 @@ function updateListHeading() {
   const headingEl = document.getElementById('pageTitle');
   if (headingEl) headingEl.textContent = category ? `${category} · 全部文章` : '全部文章';
 
-  if (category && keyword) document.title = `${category} · 搜索「${keyword}」 | 林墨笔记`;
-  else if (category) document.title = `${category} · 全部文章 | 林墨笔记`;
-  else if (keyword) document.title = `搜索「${keyword}」 | 林墨笔记`;
-  else document.title = '全部文章 | 林墨笔记';
+  if (category && keyword) document.title = `${category} · 搜索「${keyword}」 | 翔宇笔记`;
+  else if (category) document.title = `${category} · 全部文章 | 翔宇笔记`;
+  else if (keyword) document.title = `搜索「${keyword}」 | 翔宇笔记`;
+  else document.title = '全部文章 | 翔宇笔记';
 }
 
 function updateArticleList() {
