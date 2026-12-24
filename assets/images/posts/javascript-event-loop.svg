@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="JavaScript 事件循环中调用栈、微任务队列、渲染与宏任务队列的关系">
+  <rect width="1200" height="600" fill="#f8fafc"/>
+
+  <text x="56" y="66" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="30" font-weight="800" fill="#0f172a">一次事件循环里，代码按什么顺序执行？</text>
+  <text x="56" y="98" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#64748b">同步代码执行完 → 清空微任务 → 浏览器视情况渲染 → 取出一个宏任务</text>
+
+  <!-- 左：调用栈 -->
+  <rect x="56" y="130" width="300" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="80" y="170" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="800" fill="#0f172a">调用栈</text>
+  <text x="332" y="170" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="13" fill="#94a3b8">CALL STACK</text>
+
+  <text x="80" y="204" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="15" fill="#64748b">后进先出：栈顶的函数先执行</text>
+
+  <rect x="80" y="338" width="252" height="52" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="206" y="370" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#1d4ed8">同步代码（当前执行）</text>
+  <rect x="80" y="402" width="252" height="52" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="206" y="434" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#475569">事件回调 / 微任务回调</text>
+  <rect x="80" y="466" width="252" height="52" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="206" y="498" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#64748b">下一个宏任务</text>
+  <g fill="#3b82f6">
+    <path d="M 124 318 L 134 302 L 144 318 Z"/>
+  </g>
+  <text x="154" y="318" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="600" fill="#3b82f6">栈顶</text>
+
+  <!-- 中：事件循环 -->
+  <rect x="380" y="130" width="404" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="404" y="170" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="800" fill="#0f172a">事件循环</text>
+  <text x="760" y="170" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="13" fill="#94a3b8">EVENT LOOP</text>
+
+  <circle cx="582" cy="278" r="76" fill="#eff6ff" stroke="#dbeafe" stroke-width="2"/>
+  <circle cx="582" cy="278" r="58" fill="none" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" stroke-dasharray="250 114"/>
+  <path d="M 636 248 L 644 266 L 624 264 Z" fill="#3b82f6"/>
+  <text x="582" y="273" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#1d4ed8">Event</text>
+  <text x="582" y="295" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#1d4ed8">Loop</text>
+
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="15" fill="#334155">
+    <circle cx="416" cy="380" r="11" fill="#3b82f6"/>
+    <text x="416" y="385" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+    <text x="436" y="385" font-weight="700">清空所有微任务</text>
+    <text x="436" y="404" font-size="13" fill="#94a3b8">新产生的微任务也要在本轮执行完</text>
+
+    <circle cx="416" cy="436" r="11" fill="#6366f1"/>
+    <text x="416" y="441" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+    <text x="436" y="441" font-weight="700">浏览器决定是否渲染</text>
+    <text x="436" y="460" font-size="13" fill="#94a3b8">约每 16.7ms 一次，不是每轮都渲染</text>
+
+    <circle cx="416" cy="492" r="11" fill="#0ea5e9"/>
+    <text x="416" y="497" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+    <text x="436" y="497" font-weight="700">取出一个宏任务执行</text>
+    <text x="436" y="516" font-size="13" fill="#94a3b8">执行完回到第 1 步</text>
+  </g>
+
+  <!-- 右：任务队列 -->
+  <rect x="808" y="130" width="336" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="832" y="170" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="800" fill="#0f172a">任务队列</text>
+  <text x="1120" y="170" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="13" fill="#94a3b8">QUEUES</text>
+
+  <text x="832" y="210" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">微任务队列（优先清空）</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="14" fill="#1e40af">
+    <rect x="832" y="224" width="136" height="32" rx="16" fill="#dbeafe"/>
+    <text x="900" y="245" text-anchor="middle">Promise.then</text>
+    <rect x="978" y="224" width="142" height="32" rx="16" fill="#dbeafe"/>
+    <text x="1049" y="245" text-anchor="middle">queueMicrotask</text>
+    <rect x="832" y="266" width="170" height="32" rx="16" fill="#eef2ff"/>
+    <text x="917" y="287" text-anchor="middle" fill="#4338ca">MutationObserver</text>
+  </g>
+
+  <line x1="832" y1="322" x2="1120" y2="322" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <text x="832" y="358" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#0369a1">宏任务队列（每轮取一个）</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="14" fill="#334155">
+    <rect x="832" y="372" width="112" height="32" rx="16" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="888" y="393" text-anchor="middle">setTimeout</text>
+    <rect x="954" y="372" width="112" height="32" rx="16" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="1010" y="393" text-anchor="middle">setInterval</text>
+    <rect x="832" y="414" width="128" height="32" rx="16" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="896" y="435" text-anchor="middle">I/O 回调</text>
+    <rect x="970" y="414" width="136" height="32" rx="16" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="1038" y="435" text-anchor="middle">UI 事件回调</text>
+  </g>
+
+  <rect x="832" y="470" width="288" height="56" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="976" y="493" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700" fill="#92400e">记住：微任务永远插队在同轮宏任务之前</text>
+  <text x="976" y="513" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#b45309">所以 Promise 的回调总比 setTimeout 先执行</text>
+
+  <!-- 顶部流向小箭头 -->
+  <g fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="364,270 372,278 364,286"/>
+    <polyline points="792,270 800,278 792,286"/>
+  </g>
+</svg>

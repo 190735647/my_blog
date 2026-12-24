@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="CSS 容器查询实战封面">
+  <defs>
+    <linearGradient id="cqBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0369a1"/>
+      <stop offset="0.5" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="cqGlow" cx="0.88" cy="0.2" r="0.65">
+      <stop offset="0" stop-color="#a5b4fc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cqDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#cqBg)"/>
+  <rect width="1200" height="630" fill="url(#cqGlow)"/>
+  <rect x="180" width="840" height="630" fill="url(#cqDots)"/>
+  <circle cx="170" cy="580" r="180" fill="#0c4a6e" fill-opacity="0.30"/>
+  <circle cx="1010" cy="80" r="130" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 左侧文字 -->
+  <text x="210" y="204" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" letter-spacing="5" fill="#e0e7ff">前端 · CSS</text>
+  <text x="210" y="306" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="76" font-weight="800" fill="#ffffff">容器查询</text>
+  <rect x="210" y="334" width="68" height="7" rx="3.5" fill="#fde68a"/>
+  <text x="210" y="392" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="28" font-weight="500" fill="#e0e7ff">让组件真正学会「看情况变形」</text>
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="20" fill="#c7d2fe">
+    <text x="210" y="448">container-type: inline-size;</text>
+    <text x="210" y="480">@container (min-width: 480px) { ... }</text>
+  </g>
+
+  <!-- 右侧：嵌套容器示意 -->
+  <g>
+    <rect x="676" y="142" width="336" height="348" rx="22" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="10 9"/>
+    <text x="692" y="172" font-family="Consolas, Menlo, monospace" font-size="15" fill="#e0e7ff">container</text>
+
+    <!-- 宽卡片（横向） -->
+    <rect x="702" y="190" width="284" height="104" rx="14" fill="#ffffff"/>
+    <rect x="718" y="206" width="72" height="72" rx="10" fill="#3b82f6"/>
+    <rect x="806" y="216" width="130" height="12" rx="6" fill="#1e293b"/>
+    <rect x="806" y="238" width="160" height="8" rx="4" fill="#cbd5e1"/>
+    <rect x="806" y="256" width="132" height="8" rx="4" fill="#cbd5e1"/>
+    <rect x="806" y="274" width="56" height="8" rx="4" fill="#93c5fd"/>
+
+    <!-- 窄卡片（纵向） -->
+    <rect x="702" y="312" width="146" height="156" rx="14" fill="#ffffff"/>
+    <rect x="714" y="324" width="122" height="58" rx="8" fill="#6366f1"/>
+    <rect x="714" y="394" width="86" height="10" rx="5" fill="#1e293b"/>
+    <rect x="714" y="412" width="122" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="714" y="426" width="108" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="714" y="446" width="48" height="7" rx="3.5" fill="#a5b4fc"/>
+
+    <!-- 窄容器 -->
+    <rect x="862" y="312" width="124" height="156" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="7 6"/>
+    <rect x="878" y="328" width="92" height="40" rx="7" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="878" y="380" width="66" height="8" rx="4" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="878" y="396" width="92" height="6" rx="3" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="878" y="410" width="80" height="6" rx="3" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="878" y="432" width="40" height="6" rx="3" fill="#fde68a"/>
+  </g>
+
+  <text x="210" y="554" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#e0e7ff" fill-opacity="0.85">LINMO.DEV · TECH NOTES</text>
+</svg>

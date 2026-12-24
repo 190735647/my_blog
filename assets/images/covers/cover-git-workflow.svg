@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Git 工作流进阶封面">
+  <defs>
+    <linearGradient id="gwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="gwGlow" cx="0.85" cy="0.18" r="0.65">
+      <stop offset="0" stop-color="#93c5fd" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#93c5fd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gwDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#gwBg)"/>
+  <rect width="1200" height="630" fill="url(#gwGlow)"/>
+  <rect x="180" width="840" height="630" fill="url(#gwDots)"/>
+  <circle cx="1010" cy="96" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="160" cy="580" r="170" fill="#0b1220" fill-opacity="0.45"/>
+
+  <!-- 左侧文字 -->
+  <text x="210" y="204" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" letter-spacing="5" fill="#bfdbfe">工程化 · GIT</text>
+  <text x="210" y="300" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="60" font-weight="800" fill="#ffffff">优雅的提交历史</text>
+  <rect x="210" y="328" width="68" height="7" rx="3.5" fill="#fde68a"/>
+  <text x="210" y="386" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="500" fill="#dbeafe">rebase · cherry-pick · 团队协作</text>
+  <rect x="210" y="424" width="356" height="48" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+  <text x="228" y="455" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="19" fill="#bfdbfe">$ git rebase -i HEAD~4</text>
+
+  <!-- 右侧：分支图 -->
+  <g>
+    <!-- 主线 -->
+    <line x1="676" y1="336" x2="1004" y2="336" stroke="#ffffff" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+    <!-- 特性分支 -->
+    <path d="M 770 336 C 782 270, 806 238, 842 238 L 912 238 C 944 238, 964 278, 980 334" fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 主线提交节点 -->
+    <circle cx="724" cy="336" r="13" fill="#60a5fa" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="770" cy="336" r="13" fill="#60a5fa" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="980" cy="336" r="13" fill="#60a5fa" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="992" cy="336" r="14" fill="#fde68a" stroke="#0f172a" stroke-width="4"/>
+
+    <!-- 特性分支提交节点 -->
+    <circle cx="842" cy="238" r="13" fill="#c4b5fd" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="886" cy="238" r="13" fill="#c4b5fd" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="930" cy="238" r="13" fill="#c4b5fd" stroke="#0f172a" stroke-width="4"/>
+
+    <!-- 标签 -->
+    <rect x="680" y="366" width="58" height="28" rx="14" fill="#3b82f6"/>
+    <text x="709" y="385" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#ffffff">main</text>
+
+    <rect x="848" y="194" width="80" height="28" rx="14" fill="#1e40af"/>
+    <text x="888" y="213" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#dbeafe">feature</text>
+
+    <rect x="944" y="366" width="62" height="28" rx="14" fill="#fde68a"/>
+    <text x="975" y="385" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#78350f">HEAD</text>
+
+    <!-- 合并箭头提示 -->
+    <path d="M 986 306 L 996 322 L 978 322 Z" fill="#fde68a"/>
+  </g>
+
+  <text x="210" y="554" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#bfdbfe" fill-opacity="0.85">LINMO.DEV · TECH NOTES</text>
+</svg>

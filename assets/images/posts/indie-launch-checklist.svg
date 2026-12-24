@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="独立开发者上线前的五项检查清单和两周上线节奏">
+  <rect width="1200" height="600" fill="#f8fafc"/>
+
+  <text x="56" y="66" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="30" font-weight="800" fill="#0f172a">上线前，先确认这 5 件事</text>
+  <text x="56" y="100" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#64748b">不是功能清单，而是让第一个用户顺利走到「aha 时刻」的检查表</text>
+
+  <!-- 左：检查清单 -->
+  <rect x="56" y="138" width="660" height="410" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <circle cx="100" cy="190" r="17" fill="#3b82f6"/>
+    <path d="M 92 190 L 98 196 L 108 184" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="185" font-size="19" font-weight="800" fill="#0f172a">问题验证</text>
+    <text x="132" y="209" font-size="15" fill="#64748b">至少和 10 位目标用户认真聊过，而不是问朋友「你觉得怎么样」</text>
+
+    <circle cx="100" cy="262" r="17" fill="#3b82f6"/>
+    <path d="M 92 262 L 98 268 L 108 256" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="257" font-size="19" font-weight="800" fill="#0f172a">最小版本</text>
+    <text x="132" y="281" font-size="15" fill="#64748b">只保留一个核心闭环，其他想法统统记进「以后再说」</text>
+
+    <circle cx="100" cy="334" r="17" fill="#3b82f6"/>
+    <path d="M 92 334 L 98 340 L 108 328" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="329" font-size="19" font-weight="800" fill="#0f172a">落地页</text>
+    <text x="132" y="353" font-size="15" fill="#64748b">用一句话说清：为谁、解决什么问题、凭什么选你</text>
+
+    <circle cx="100" cy="406" r="17" fill="#3b82f6"/>
+    <path d="M 92 406 L 98 412 L 108 400" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="401" font-size="19" font-weight="800" fill="#0f172a">发布准备</text>
+    <text x="132" y="425" font-size="15" fill="#64748b">域名、访问统计、错误监控和反馈入口，一个都不能少</text>
+
+    <circle cx="100" cy="478" r="17" fill="#f59e0b"/>
+    <path d="M 92 478 L 98 484 L 108 472" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="473" font-size="19" font-weight="800" fill="#0f172a">冷启动</text>
+    <text x="132" y="497" font-size="15" fill="#64748b">去用户已经在的地方，真诚地分享一次而不是群发广告</text>
+  </g>
+
+  <!-- 右：两周节奏 -->
+  <rect x="748" y="138" width="396" height="410" rx="20" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="776" y="182" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="800" fill="#1d4ed8">两周上线节奏</text>
+
+  <line x1="798" y1="222" x2="798" y2="518" stroke="#93c5fd" stroke-width="3" stroke-dasharray="6 7"/>
+
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <circle cx="798" cy="234" r="9" fill="#3b82f6" stroke="#ffffff" stroke-width="4"/>
+    <text x="826" y="224" font-size="14" font-weight="700" fill="#2563eb">第 1–3 天</text>
+    <text x="826" y="248" font-size="18" font-weight="800" fill="#0f172a">访谈与验证</text>
+    <text x="826" y="270" font-size="14" fill="#475569">确认问题真实存在，且有人愿意付费</text>
+
+    <circle cx="798" cy="308" r="9" fill="#3b82f6" stroke="#ffffff" stroke-width="4"/>
+    <text x="826" y="298" font-size="14" font-weight="700" fill="#2563eb">第 4–9 天</text>
+    <text x="826" y="322" font-size="18" font-weight="800" fill="#0f172a">做出 MVP</text>
+    <text x="826" y="344" font-size="14" fill="#475569">只做核心闭环，每天都能演示</text>
+
+    <circle cx="798" cy="382" r="9" fill="#3b82f6" stroke="#ffffff" stroke-width="4"/>
+    <text x="826" y="372" font-size="14" font-weight="700" fill="#2563eb">第 10–12 天</text>
+    <text x="826" y="396" font-size="18" font-weight="800" fill="#0f172a">落地页与埋点</text>
+    <text x="826" y="418" font-size="14" fill="#475569">讲清价值，装好统计与反馈入口</text>
+
+    <circle cx="798" cy="464" r="9" fill="#f59e0b" stroke="#ffffff" stroke-width="4"/>
+    <text x="826" y="454" font-size="14" font-weight="700" fill="#b45309">第 13–14 天</text>
+    <text x="826" y="478" font-size="18" font-weight="800" fill="#0f172a">发布与复盘</text>
+    <text x="826" y="500" font-size="14" fill="#475569">找到前 10 位用户，逐条记录反馈</text>
+  </g>
+</svg>

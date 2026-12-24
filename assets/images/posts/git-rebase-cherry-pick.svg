@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Git rebase 前后提交历史对比：从分叉与合并提交变为线性历史">
+  <rect width="1200" height="600" fill="#f8fafc"/>
+
+  <text x="56" y="64" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="30" font-weight="800" fill="#0f172a">rebase 前后对比：让提交历史像一条清晰的叙事线</text>
+
+  <!-- 上：整理前 -->
+  <rect x="56" y="100" width="1088" height="214" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="84" y="138" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" font-weight="800" fill="#64748b">整理前 · 分叉、合并提交，还混着临时提交</text>
+  <text x="1116" y="138" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94a3b8">git log --graph</text>
+
+  <!-- 上：主线 -->
+  <line x1="120" y1="232" x2="1090" y2="232" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="170" cy="232" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="252" cy="232" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="820" cy="232" r="13" fill="#f59e0b" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="930" cy="232" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="1020" cy="232" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- 上：特性分支 -->
+  <path d="M 252 232 C 276 196, 300 184, 346 184 L 706 184 C 756 184, 786 198, 814 228" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="380" cy="184" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="490" cy="184" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="600" cy="184" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="700" cy="184" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="170" y="262">A</text>
+    <text x="252" y="262">B</text>
+    <text x="380" y="160">feat: 登录</text>
+    <text x="490" y="160">fix typo</text>
+    <text x="600" y="160">wip</text>
+    <text x="700" y="160">feat: 测试</text>
+    <text x="820" y="262" fill="#b45309">merge</text>
+    <text x="930" y="262">C</text>
+    <text x="1020" y="262">D</text>
+  </g>
+  <rect x="120" y="272" width="58" height="26" rx="13" fill="#dbeafe"/>
+  <text x="149" y="290" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#1d4ed8">main</text>
+  <rect x="346" y="272" width="82" height="26" rx="13" fill="#ede9fe"/>
+  <text x="387" y="290" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#6d28d9">feature</text>
+
+  <!-- 下：整理后 -->
+  <rect x="56" y="330" width="1088" height="224" rx="20" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="84" y="368" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" font-weight="800" fill="#1d4ed8">rebase 后 · 线性历史，像读故事一样顺畅</text>
+  <text x="1116" y="368" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94a3b8">git rebase main</text>
+
+  <line x1="120" y1="454" x2="1090" y2="454" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="170" cy="454" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="250" cy="454" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="370" cy="454" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="470" cy="454" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="570" cy="454" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="670" cy="454" r="13" fill="#a78bfa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="810" cy="454" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="950" cy="454" r="13" fill="#60a5fa" stroke="#ffffff" stroke-width="4"/>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="13" text-anchor="middle">
+    <text x="170" y="484" fill="#64748b">A</text>
+    <text x="250" y="484" fill="#64748b">B</text>
+    <text x="370" y="484" fill="#6d28d9">feat: 登录</text>
+    <text x="470" y="484" fill="#6d28d9">fix typo</text>
+    <text x="570" y="484" fill="#6d28d9">wip</text>
+    <text x="670" y="484" fill="#6d28d9">feat: 测试</text>
+    <text x="810" y="484" fill="#64748b">C</text>
+    <text x="950" y="484" fill="#64748b">D</text>
+  </g>
+  <rect x="922" y="404" width="56" height="26" rx="13" fill="#fde68a"/>
+  <text x="950" y="422" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#78350f">HEAD</text>
+
+  <text x="600" y="524" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="15" fill="#94a3b8">没有 merge commit，历史是一条直线；再配合 squash，就能顺手清掉「wip」</text>
+</svg>

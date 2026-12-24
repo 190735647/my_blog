@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="用 Claude Code 打造高效前端工作流封面">
+  <defs>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e40af"/>
+      <stop offset="0.5" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <radialGradient id="ccGlow" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ccDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ccBg)"/>
+  <rect width="1200" height="630" fill="url(#ccGlow)"/>
+  <rect x="180" width="840" height="630" fill="url(#ccDots)"/>
+  <circle cx="1010" cy="90" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="1010" cy="90" r="96" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="190" cy="560" r="170" fill="#1e3a8a" fill-opacity="0.30"/>
+
+  <!-- 左侧文字（位于裁切安全区） -->
+  <text x="210" y="204" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" letter-spacing="5" fill="#dbeafe">AI 编程 · 工作流</text>
+  <text x="210" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" fill="#ffffff">Claude Code</text>
+  <text x="210" y="378" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="60" font-weight="800" fill="#ffffff">高效前端工作流</text>
+  <rect x="210" y="406" width="68" height="7" rx="3.5" fill="#fde68a"/>
+  <text x="210" y="462" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="26" font-weight="500" fill="#dbeafe">从需求拆解到代码上线的完整实践</text>
+
+  <!-- 右侧终端窗口 -->
+  <g>
+    <rect x="700" y="146" width="320" height="340" rx="20" fill="#0b1220" fill-opacity="0.94" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+    <line x1="700" y1="196" x2="1020" y2="196" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="730" cy="171" r="6" fill="#f87171"/>
+    <circle cx="752" cy="171" r="6" fill="#fbbf24"/>
+    <circle cx="774" cy="171" r="6" fill="#34d399"/>
+    <text x="985" y="177" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#64748b">bash</text>
+
+    <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18">
+      <text x="726" y="240" fill="#93c5fd">$ claude</text>
+      <text x="726" y="276" fill="#e2e8f0"><tspan fill="#60a5fa">read </tspan>CLAUDE.md</text>
+      <text x="726" y="310" fill="#e2e8f0"><tspan fill="#60a5fa">plan </tspan>需求拆解与任务清单</text>
+      <text x="726" y="344" fill="#e2e8f0"><tspan fill="#60a5fa">edit </tspan>src/components/</text>
+      <text x="726" y="378" fill="#e2e8f0"><tspan fill="#60a5fa">test </tspan><tspan fill="#86efac">✓ 24 passed</tspan></text>
+      <text x="726" y="412" fill="#e2e8f0"><tspan fill="#60a5fa">diff </tspan><tspan fill="#fde68a">review changes</tspan></text>
+      <text x="726" y="446" fill="#e2e8f0"><tspan fill="#60a5fa">git  </tspan><tspan fill="#86efac">✓ committed</tspan></text>
+    </g>
+    <rect x="726" y="462" width="20" height="4" rx="2" fill="#93c5fd"/>
+    <rect x="726" y="458" width="4" height="12" rx="1" fill="#93c5fd" opacity="0.9"/>
+  </g>
+
+  <text x="210" y="554" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#bfdbfe" fill-opacity="0.85">LINMO.DEV · TECH NOTES</text>
+</svg>

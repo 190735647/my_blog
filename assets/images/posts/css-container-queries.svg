@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="容器查询让同一张卡片在宽窄容器中呈现不同布局">
+  <defs>
+    <linearGradient id="cqCardA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="cqCardB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+
+  <text x="56" y="68" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="30" font-weight="800" fill="#0f172a">容器查询：组件根据「自己的宽度」调整布局</text>
+  <text x="56" y="102" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#64748b">同一个 .card 组件，放进不同宽度的容器里，就自动切换形态</text>
+
+  <!-- 左侧：宽容器 -->
+  <rect x="56" y="140" width="500" height="356" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="80" y="162" width="186" height="34" rx="17" fill="#eff6ff"/>
+  <text x="173" y="185" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#2563eb">宽容器 · ≥ 560px</text>
+
+  <rect x="86" y="220" width="440" height="156" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="106" y="240" width="128" height="116" rx="12" fill="url(#cqCardA)"/>
+  <circle cx="146" cy="280" r="16" fill="#ffffff" fill-opacity="0.35"/>
+  <path d="M 106 356 L 158 318 L 196 342 L 234 304 L 234 344 A 12 12 0 0 1 222 356 Z" fill="#ffffff" fill-opacity="0.28"/>
+
+  <rect x="256" y="250" width="150" height="16" rx="8" fill="#1e293b"/>
+  <rect x="256" y="280" width="248" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="256" y="300" width="222" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="256" y="320" width="180" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="256" y="344" width="92" height="26" rx="13" fill="#3b82f6"/>
+  <text x="302" y="362" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">阅读全文</text>
+
+  <text x="306" y="422" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" fill="#475569">宽容器里，图片在左、文字在右</text>
+  <text x="306" y="448" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94a3b8">@container (min-width: 560px)</text>
+
+  <!-- 右侧：窄容器 -->
+  <rect x="644" y="140" width="500" height="356" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="948" y="162" width="172" height="34" rx="17" fill="#eef2ff"/>
+  <text x="1034" y="185" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#4f46e5">窄容器 · &lt; 560px</text>
+
+  <!-- 窄容器 A -->
+  <rect x="680" y="220" width="196" height="240" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="698" y="238" width="160" height="88" rx="10" fill="url(#cqCardB)"/>
+  <circle cx="738" cy="270" r="12" fill="#ffffff" fill-opacity="0.35"/>
+  <path d="M 698 326 L 742 296 L 780 316 L 818 286 L 858 326 L 858 326 Z" fill="#ffffff" fill-opacity="0.26"/>
+  <rect x="698" y="342" width="112" height="12" rx="6" fill="#1e293b"/>
+  <rect x="698" y="364" width="150" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="698" y="380" width="132" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="698" y="402" width="70" height="22" rx="11" fill="#6366f1"/>
+  <text x="733" y="417" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="700" fill="#ffffff">阅读全文</text>
+
+  <!-- 窄容器 B -->
+  <rect x="908" y="220" width="196" height="240" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="926" y="238" width="160" height="88" rx="10" fill="url(#cqCardA)"/>
+  <circle cx="966" cy="270" r="12" fill="#ffffff" fill-opacity="0.35"/>
+  <path d="M 926 326 L 970 296 L 1008 316 L 1046 286 L 1086 326 Z" fill="#ffffff" fill-opacity="0.26"/>
+  <rect x="926" y="342" width="126" height="12" rx="6" fill="#1e293b"/>
+  <rect x="926" y="364" width="150" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="926" y="380" width="110" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="926" y="402" width="70" height="22" rx="11" fill="#3b82f6"/>
+  <text x="961" y="417" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="700" fill="#ffffff">阅读全文</text>
+
+  <text x="894" y="492" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" fill="#475569">窄容器里，自动切换为上下堆叠</text>
+
+  <!-- 中间 @container 徽标 -->
+  <circle cx="600" cy="318" r="44" fill="#3b82f6" stroke="#ffffff" stroke-width="6"/>
+  <text x="600" y="315" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ffffff">@container</text>
+  <text x="600" y="332" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#dbeafe">inline-size</text>
+
+  <!-- 底部代码条 -->
+  <rect x="56" y="524" width="1088" height="48" rx="14" fill="#0f172a"/>
+  <text x="600" y="554" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17" fill="#e2e8f0"><tspan fill="#93c5fd">.card-wrap</tspan> { container-type: inline-size; }   <tspan fill="#64748b">/* 先声明容器 */</tspan></text>
+</svg>

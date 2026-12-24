@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="列表接口优化前后 P95 响应时间柱状图：820ms、520ms、210ms、140ms">
+  <rect width="1200" height="600" fill="#f8fafc"/>
+
+  <text x="56" y="66" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="30" font-weight="800" fill="#0f172a">一次列表接口优化：P95 从 820ms 降到 140ms</text>
+  <text x="56" y="100" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#64748b">按收益排序的四步：加联合索引 → 加缓存 → 裁剪字段 → 分页与限流</text>
+
+  <!-- 左侧柱状图 -->
+  <rect x="56" y="138" width="750" height="410" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="778" y="176" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" fill="#94a3b8">P95 响应时间（ms）</text>
+
+  <!-- 网格线 -->
+  <g stroke="#eef2f6" stroke-width="1.5">
+    <line x1="118" y1="480" x2="772" y2="480"/>
+    <line x1="118" y1="378" x2="772" y2="378"/>
+    <line x1="118" y1="276" x2="772" y2="276"/>
+    <line x1="118" y1="174" x2="772" y2="174"/>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#94a3b8" text-anchor="end">
+    <text x="106" y="485">0</text>
+    <text x="106" y="383">300</text>
+    <text x="106" y="281">600</text>
+    <text x="106" y="179">900</text>
+  </g>
+
+  <!-- 柱形 -->
+  <rect x="188" y="201" width="88" height="279" rx="10" fill="#cbd5e1"/>
+  <rect x="334" y="303" width="88" height="177" rx="10" fill="#93c5fd"/>
+  <rect x="480" y="409" width="88" height="71" rx="10" fill="#60a5fa"/>
+  <rect x="626" y="432" width="88" height="48" rx="10" fill="#2563eb"/>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="24" font-weight="800" text-anchor="middle">
+    <text x="232" y="187" fill="#475569">820</text>
+    <text x="378" y="289" fill="#1d4ed8">520</text>
+    <text x="524" y="395" fill="#1d4ed8">210</text>
+    <text x="670" y="418" fill="#1d4ed8">140</text>
+  </g>
+
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" fill="#475569" text-anchor="middle">
+    <text x="232" y="514">优化前基线</text>
+    <text x="378" y="514">+ 联合索引</text>
+    <text x="524" y="514">+ Redis 缓存</text>
+    <text x="670" y="514">+ 字段裁剪与分页</text>
+  </g>
+
+  <!-- 右侧关键动作 -->
+  <rect x="830" y="138" width="314" height="410" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="854" y="180" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="800" fill="#0f172a">关键动作</text>
+
+  <line x1="872" y1="228" x2="872" y2="472" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <circle cx="872" cy="226" r="15" fill="#eff6ff"/>
+    <text x="872" y="231" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">01</text>
+    <text x="898" y="223" font-size="17" font-weight="800" fill="#1e293b">联合索引</text>
+    <text x="898" y="245" font-size="14" fill="#64748b">覆盖 where + order by 字段</text>
+
+    <circle cx="872" cy="306" r="15" fill="#eff6ff"/>
+    <text x="872" y="311" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">02</text>
+    <text x="898" y="303" font-size="17" font-weight="800" fill="#1e293b">Redis 缓存</text>
+    <text x="898" y="325" font-size="14" fill="#64748b">热点列表 60 秒过期 + 主动失效</text>
+
+    <circle cx="872" cy="386" r="15" fill="#eff6ff"/>
+    <text x="872" y="391" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">03</text>
+    <text x="898" y="383" font-size="17" font-weight="800" fill="#1e293b">字段裁剪</text>
+    <text x="898" y="405" font-size="14" fill="#64748b">只查列表真正需要的字段</text>
+
+    <circle cx="872" cy="466" r="15" fill="#eff6ff"/>
+    <text x="872" y="471" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">04</text>
+    <text x="898" y="463" font-size="17" font-weight="800" fill="#1e293b">分页与限流</text>
+    <text x="898" y="485" font-size="14" fill="#64748b">强制 limit，限制最大页大小</text>
+  </g>
+</svg>

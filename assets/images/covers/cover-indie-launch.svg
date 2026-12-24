@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="独立开发者上线清单封面">
+  <defs>
+    <linearGradient id="ilBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="0.55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="ilGlow" cx="0.86" cy="0.16" r="0.65">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ilDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ilBg)"/>
+  <rect width="1200" height="630" fill="url(#ilGlow)"/>
+  <rect x="180" width="840" height="630" fill="url(#ilDots)"/>
+  <circle cx="1010" cy="90" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="160" cy="580" r="170" fill="#1e3a8a" fill-opacity="0.30"/>
+
+  <!-- 左侧文字 -->
+  <text x="210" y="204" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" letter-spacing="5" fill="#e0f2fe">随笔 · 独立开发</text>
+  <text x="210" y="294" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="64" font-weight="800" fill="#ffffff">从想法到</text>
+  <text x="210" y="370" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="64" font-weight="800" fill="#ffffff">第一个用户</text>
+  <rect x="210" y="398" width="68" height="7" rx="3.5" fill="#fde68a"/>
+  <text x="210" y="452" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="28" font-weight="500" fill="#e0f2fe">独立开发者的产品上线清单</text>
+
+  <!-- 右侧：清单卡片 -->
+  <g>
+    <rect x="704" y="154" width="300" height="344" rx="22" fill="#ffffff" fill-opacity="0.96"/>
+    <rect x="814" y="136" width="80" height="32" rx="12" fill="#dbeafe"/>
+    <rect x="832" y="146" width="44" height="6" rx="3" fill="#93c5fd"/>
+
+    <text x="728" y="212" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#64748b">LAUNCH CHECKLIST</text>
+
+    <!-- 检查项 -->
+    <g>
+      <circle cx="744" cy="250" r="13" fill="#3b82f6"/>
+      <path d="M 738 250 L 743 255 L 751 245" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="772" y="243" width="150" height="12" rx="6" fill="#1e293b"/>
+
+      <circle cx="744" cy="296" r="13" fill="#3b82f6"/>
+      <path d="M 738 296 L 743 301 L 751 291" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="772" y="289" width="176" height="12" rx="6" fill="#1e293b"/>
+
+      <circle cx="744" cy="342" r="13" fill="#3b82f6"/>
+      <path d="M 738 342 L 743 347 L 751 337" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="772" y="335" width="128" height="12" rx="6" fill="#1e293b"/>
+
+      <circle cx="744" cy="388" r="13" fill="#3b82f6"/>
+      <path d="M 738 388 L 743 393 L 751 383" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="772" y="381" width="164" height="12" rx="6" fill="#1e293b"/>
+
+      <circle cx="744" cy="434" r="13" fill="#fbbf24"/>
+      <circle cx="744" cy="434" r="5" fill="#ffffff"/>
+      <rect x="772" y="427" width="104" height="12" rx="6" fill="#94a3b8"/>
+    </g>
+
+    <!-- 小火箭 -->
+    <g transform="translate(992, 148) rotate(38)">
+      <path d="M 0 -40 C 16 -22 16 4 9 22 L -9 22 C -16 4 -16 -22 0 -40 Z" fill="#ffffff"/>
+      <circle cx="0" cy="-6" r="7" fill="#3b82f6"/>
+      <path d="M -9 8 L -22 26 L -8 22 Z" fill="#fde68a"/>
+      <path d="M 9 8 L 22 26 L 8 22 Z" fill="#fde68a"/>
+      <path d="M -6 24 C -8 36 0 46 0 46 C 0 46 8 36 6 24 Z" fill="#fbbf24"/>
+      <circle cx="-22" cy="-20" r="4" fill="#ffffff" fill-opacity="0.7"/>
+      <circle cx="24" cy="-8" r="3" fill="#ffffff" fill-opacity="0.55"/>
+    </g>
+  </g>
+
+  <text x="210" y="554" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#e0f2fe" fill-opacity="0.85">LINMO.DEV · TECH NOTES</text>
+</svg>
